@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+nav{
+    display: flex;
+    background-color:white;
+    padding: 10px; 
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    padding: 25px;
+    font-size: 25px;
+    
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+    font-size: 30px;
+}
+
+section#home{
+    height: 100vh;
+    background-image: url('https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/04/atividade-fisica-adolescentes-e1681913091185.jpg?w=1200&h=675&crop=1');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home{
+    position: relative;
+
+}
+
+.Hero-texto{
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(3, 4, 78);
+}
+.Hero-texto h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.Hero-texto a{
+    background-color: rgb(4, 59, 177);
+
+    color: white;
+    padding: 12px  24px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 1.4rem;
+
+
+}
+
+.Hero-texto a:hover{
+    background-color: rgb(121, 146, 201);
+    color: white;
+    transition: transform 0.3s, background-color 0.3s, color 0.3s;
+}
+.Hero-texto p{
+    font-size: 1.5rem;
+}
+
+
+#diferenciais{
+    padding: 80px 40px;
+    text-align: center;
+    background-color:white;
+    color: black;
+}
+
+#diferenciais h2{
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.cards{
+    display:flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top:40px;
+    font-size: 20px;
+    color: white;
+    padding: 0 40px;
+    
+}
+
+
+.cards p{
+    font-size: 25px;
+    color: white;
+}
+
+
+.cards h3{
+    font-size: 1.8rem;
+   color: white;
+}
+.card {
+    background-color: rgb(4, 59, 177);
+    border-radius: 20px;
+    flex: 1;
+    text-align: center;
+    display: flex;
+flex-direction: column;
+transition: transform 0.3s, background-color 0.3s;
+}
+.card:hover {
+    background-color: rgb(121, 146, 201);
+    transform: scale(1.05);
+}
+.card img {
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.card-conteudo {
+    padding: 20px;
+    display: flex;
+flex-direction: column;
+justify-content: flex-start;
+flex: 1;
+}
+#planos {
+    padding: 80px 40px;
+    text-align: center;
+   background-color:white;
+    color: black;
+}
+.planos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+    color: black;
+}
+.plano {
+    background-color:rgb(4, 59, 177);
+    border-radius: 20px;
+    padding: 30px;
+    flex: 1;
+    text-align: left;
+    color: white;
+    min-height: 350px;
+     display: flex;
+    flex-direction: column;
+}
+
+.plano h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.plano h4 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.plano ul {
+    list-style: none;
+    padding: 0;
+}
+
+.plano li {
+    margin-bottom: 10px;
+}
+
+.btn-plano {
+    display: block;
+    padding: 12px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: auto;
+transition: transform 0.3s, background-color 0.3s, color 0.3s;
+}
+.btn-plano:hover {
+    background-color: rgb(121, 146, 201);
+    color: black;
+    transform: scale(1.05);
+
+}
+
+#contato {
+    padding: 100px 40px;
+    background-color: #03057e;
+    color: white;
+    text-align: center;
+    
+}
+
+#contato h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+#contato form {
+    max-width: 600px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    color: rgba(255,255,255,0.7);
+}
+
+.campo input, .campo textarea {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 4px;
+    padding: 14px;
+    color: white;
+    font-size: 1rem;
+}
+
+.campo textarea {
+    height: 150px;
+}
+
+#contato button {
+    padding: 14px 32px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 0.9rem;
+    transition: transform 0.2s, background-color 0.2s;
+    border-radius: 10px;
+    margin-top: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+#contato button:hover {
+    transform: scale(1.05);
+    background-color:rgb(121, 146, 201);
+    color: #03057e;
+}
+
+#contato .contato-subtitulo {
+    font-size: 1rem;
+    letter-spacing: 4px;
+}
+
+#contato h2 {
+    font-size: 4rem;
+}
+
+#contato p {
+    font-size: 1.2rem;
+}
+.redes-sociais {
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.redes-sociais a {
+    color: white;
+    font-size: 2rem;
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s;
+}
+.redes-sociais a:hover {
+    color: rgb(121, 146, 201);
+    transform: translateY(-5px);
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-redes a {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-redes a:hover {
+    color: rgb(121, 146, 201);
+}
